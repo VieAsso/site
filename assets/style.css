@@ -417,3 +417,46 @@ footer a {
   padding-left: 1.2em;
   color: var(--muted);
 }
+
+/* Pages légales (confidentialité, mentions légales) */
+.updated {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.legal h2 {
+  margin-top: 40px;
+  font-size: 24px;
+}
+
+.legal li {
+  margin-bottom: 8px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+.legal table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  background: var(--card);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.legal th,
+.legal td {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.legal th {
+  background: var(--creme);
+  font-weight: 600;
+}
