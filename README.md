@@ -7,7 +7,8 @@ du HTML et un fichier CSS).
 |---|---|
 | `index.html` | Accueil |
 | `support/index.html` | Support (adresse de contact, questions fréquentes) |
-| `404.html` | Page introuvable |
+| `404.html` | Page introuvable, et page de secours des liens d'invitation `/join/<code>` quand l'app n'est pas installée |
+| `.well-known/apple-app-site-association` | Liens d'invitation `https://qovapp.com/join/<code>` ouverts directement dans l'app (universal links) |
 | `assets/style.css` | Styles, couleurs de la marque |
 | `CNAME` | Domaine `qovapp.com` (ne pas supprimer) |
 

@@ -15,10 +15,40 @@
         <a class="brand" href="/"><img src="/assets/qova-logo.svg" alt="" />Qova</a>
       </div>
     </header>
-    <main class="wrap page">
+    <main class="wrap page" id="not-found">
       <h1>Page introuvable</h1>
       <p class="lead">Cette page n'existe pas (ou plus).</p>
       <p><a href="/">Retour à l'accueil</a> · <a href="/support/">Support</a></p>
     </main>
+
+    <!--
+      Liens d'invitation https://qovapp.com/join/<code> : si l'app est installée, l'iPhone l'ouvre directement
+      (fichier .well-known/apple-app-site-association) et cette page ne s'affiche pas. Sinon, GitHub Pages sert
+      cette page 404 : on propose d'ouvrir le lien dans l'app ou de l'installer.
+    -->
+    <main class="wrap page" id="join" hidden>
+      <h1>Tu es invité·e à rejoindre ton asso sur Qova</h1>
+      <p class="lead">Ton bureau t'a envoyé ce lien pour rejoindre l'asso dans l'app.</p>
+      <div class="join-actions">
+        <a class="button" id="open-app" href="qova://">Ouvrir dans Qova</a>
+        <a class="button secondary" href="https://apps.apple.com/app/id6842689599">Installer Qova (iPhone)</a>
+      </div>
+      <ol class="join-steps">
+        <li>Pas encore l'app ? Installe-la depuis l'App Store.</li>
+        <li>Reviens sur cette page et touche « Ouvrir dans Qova ».</li>
+        <li>Crée ton compte : tu entres directement dans ton asso.</li>
+      </ol>
+      <p>Un souci ? <a href="/support/">Support</a></p>
+    </main>
+
+    <script>
+      const match = location.pathname.match(/^\/join\/([A-Za-z0-9_-]+)\/?$/);
+      if (match) {
+        document.title = "Rejoindre ton asso · Qova";
+        document.getElementById("not-found").hidden = true;
+        document.getElementById("join").hidden = false;
+        document.getElementById("open-app").href = "qova://join/" + match[1];
+      }
+    </script>
   </body>
 </html>
