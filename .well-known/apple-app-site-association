@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CV7UW9T499.com.vieasso.qova"],
+        "components": [{ "/": "/join/*", "comment": "Liens d'invitation : ouvrent l'app Qova si elle est installée" }]
+      }
+    ]
+  }
+}

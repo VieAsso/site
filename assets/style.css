@@ -387,3 +387,33 @@ footer a {
     padding: 56px 0;
   }
 }
+
+/* Page de secours des liens d'invitation (404.html, /join/<code>) */
+.join-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 32px;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 16px;
+  background: var(--prune);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button.secondary {
+  background: var(--card);
+  color: var(--prune);
+  border: 1px solid var(--border);
+}
+
+.join-steps {
+  margin: 0 0 32px;
+  padding-left: 1.2em;
+  color: var(--muted);
+}
